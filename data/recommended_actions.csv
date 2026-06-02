@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,CHA034,monitor,36,22.1,Proposed
+ACT0002,CHA023,monitor,4,2.3,Proposed
+ACT0003,CHA017,escalate,31,14.3,Ready
+ACT0004,CHA016,validate,42,2.4,Complete
+ACT0005,CHA031,prioritize,42,20.9,Proposed
+ACT0006,CHA033,monitor,41,9.8,In Review
+ACT0007,CHA002,automate,36,12.1,Ready
+ACT0008,CHA033,validate,8,19.9,Ready
+ACT0009,CHA028,automate,31,13.3,Complete
+ACT0010,CHA026,prioritize,11,14.7,Ready
+ACT0011,CHA022,monitor,36,2.8,In Review
+ACT0012,CHA026,automate,9,11.2,Ready
+ACT0013,CHA016,prioritize,32,11.5,Ready
+ACT0014,CHA028,automate,11,7.1,Proposed
+ACT0015,CHA036,escalate,15,15.2,Ready
+ACT0016,CHA036,validate,33,11.8,Complete
+ACT0017,CHA003,monitor,23,10.3,In Review
+ACT0018,CHA025,escalate,25,5.6,In Review
+ACT0019,CHA020,validate,2,13.0,Ready
+ACT0020,CHA012,validate,27,16.5,Proposed
+ACT0021,CHA029,automate,33,18.8,Proposed
+ACT0022,CHA003,validate,35,6.9,In Review
+ACT0023,CHA019,document,16,19.7,Proposed
+ACT0024,CHA017,monitor,3,10.5,In Review
+ACT0025,CHA025,escalate,3,4.5,Proposed
+ACT0026,CHA015,validate,2,11.2,Complete
+ACT0027,CHA027,monitor,28,19.4,Ready
+ACT0028,CHA036,escalate,10,11.1,Complete
+ACT0029,CHA021,monitor,8,20.8,Ready
+ACT0030,CHA006,monitor,18,21.5,Proposed
+ACT0031,CHA014,document,31,9.5,Complete
+ACT0032,CHA005,monitor,24,22.6,In Review
+ACT0033,CHA033,automate,18,23.3,Proposed
+ACT0034,CHA001,document,9,13.6,In Review
+ACT0035,CHA012,escalate,31,8.7,Ready
+ACT0036,CHA036,prioritize,16,14.7,Complete
+ACT0037,CHA003,validate,9,11.5,In Review
+ACT0038,CHA005,validate,39,8.8,Proposed
+ACT0039,CHA028,prioritize,31,10.7,In Review
+ACT0040,CHA033,monitor,35,12.6,Proposed
+ACT0041,CHA032,prioritize,26,10.5,Ready
+ACT0042,CHA011,document,2,12.9,Complete
+ACT0043,CHA003,automate,8,7.3,Ready
+ACT0044,CHA019,prioritize,33,23.3,Proposed
+ACT0045,CHA019,validate,41,13.4,Ready
+ACT0046,CHA031,escalate,39,8.8,In Review
+ACT0047,CHA023,document,27,15.1,Proposed
+ACT0048,CHA028,escalate,4,9.9,Complete
+ACT0049,CHA035,monitor,41,4.0,In Review
+ACT0050,CHA002,escalate,26,19.9,In Review
+ACT0051,CHA022,document,4,21.9,Proposed
+ACT0052,CHA015,monitor,22,20.4,Complete
+ACT0053,CHA016,escalate,43,14.5,Complete
+ACT0054,CHA016,document,31,23.8,In Review
+ACT0055,CHA028,monitor,24,15.7,In Review
+ACT0056,CHA033,monitor,4,13.9,In Review
+ACT0057,CHA027,validate,14,19.4,Complete
+ACT0058,CHA031,escalate,39,10.1,In Review
+ACT0059,CHA032,document,21,4.1,Complete
+ACT0060,CHA020,document,40,6.6,Ready
+ACT0061,CHA018,validate,27,5.7,In Review
+ACT0062,CHA012,monitor,40,14.5,Complete
+ACT0063,CHA029,monitor,21,20.4,Ready
+ACT0064,CHA027,prioritize,31,4.2,Ready
+ACT0065,CHA010,monitor,41,9.9,Ready
+ACT0066,CHA020,monitor,34,17.6,In Review
+ACT0067,CHA036,automate,19,13.2,In Review
+ACT0068,CHA031,prioritize,38,2.2,In Review
+ACT0069,CHA022,monitor,5,8.4,Proposed
+ACT0070,CHA003,automate,27,13.7,Complete
+ACT0071,CHA031,escalate,32,23.9,Proposed
+ACT0072,CHA015,prioritize,4,13.9,Proposed
+ACT0073,CHA013,automate,27,16.5,Ready
+ACT0074,CHA001,document,37,15.4,Proposed
+ACT0075,CHA019,monitor,12,7.7,Proposed
+ACT0076,CHA030,prioritize,33,3.1,Proposed
+ACT0077,CHA010,automate,28,4.7,In Review
+ACT0078,CHA012,document,4,4.7,Complete
+ACT0079,CHA005,monitor,35,2.8,Ready
+ACT0080,CHA028,monitor,12,21.2,Ready
+ACT0081,CHA021,document,40,21.6,In Review
+ACT0082,CHA027,escalate,20,22.8,Proposed
+ACT0083,CHA024,automate,14,11.2,Complete
+ACT0084,CHA016,validate,32,18.6,In Review
+ACT0085,CHA014,automate,11,11.7,Proposed
+ACT0086,CHA030,automate,3,4.5,In Review
+ACT0087,CHA010,validate,17,22.2,Ready
+ACT0088,CHA002,prioritize,21,14.5,Proposed
+ACT0089,CHA012,validate,43,13.0,In Review
+ACT0090,CHA032,validate,37,21.3,Proposed
+ACT0091,CHA008,escalate,35,15.9,Ready
+ACT0092,CHA035,document,4,19.2,In Review
+ACT0093,CHA005,document,8,14.6,In Review
+ACT0094,CHA022,monitor,29,21.9,Complete
+ACT0095,CHA021,escalate,26,13.0,Complete
+ACT0096,CHA034,prioritize,41,7.9,Proposed
+ACT0097,CHA011,validate,30,16.4,Complete
+ACT0098,CHA032,validate,10,10.0,Ready
+ACT0099,CHA021,automate,15,20.1,Complete
+ACT0100,CHA005,automate,19,10.3,In Review
+ACT0101,CHA021,escalate,23,21.5,In Review
+ACT0102,CHA034,validate,36,22.4,Ready
+ACT0103,CHA031,document,39,13.7,Proposed
+ACT0104,CHA015,prioritize,10,9.9,In Review
+ACT0105,CHA005,escalate,26,8.5,Ready
+ACT0106,CHA022,prioritize,43,23.1,In Review
+ACT0107,CHA011,monitor,8,22.0,Ready
+ACT0108,CHA028,document,12,15.5,Proposed
+ACT0109,CHA001,prioritize,18,21.5,In Review
+ACT0110,CHA028,document,9,10.2,In Review
+ACT0111,CHA013,document,43,16.5,Ready
+ACT0112,CHA033,prioritize,6,9.0,Complete
+ACT0113,CHA022,monitor,44,18.2,Proposed
+ACT0114,CHA007,automate,43,23.2,In Review
+ACT0115,CHA016,monitor,19,15.8,Complete
+ACT0116,CHA010,escalate,14,10.6,Proposed
+ACT0117,CHA008,prioritize,40,20.4,In Review
+ACT0118,CHA031,validate,28,6.8,Complete
+ACT0119,CHA014,escalate,7,13.5,In Review
+ACT0120,CHA011,validate,11,21.5,Ready
+ACT0121,CHA035,document,29,20.3,Proposed
+ACT0122,CHA007,automate,38,20.6,Ready
+ACT0123,CHA001,automate,6,10.9,In Review
+ACT0124,CHA016,monitor,4,7.6,In Review
+ACT0125,CHA019,document,10,22.9,Ready
+ACT0126,CHA006,document,21,14.7,Proposed
+ACT0127,CHA022,prioritize,32,21.7,Ready
+ACT0128,CHA009,prioritize,4,3.3,In Review
+ACT0129,CHA020,prioritize,6,17.3,Proposed
+ACT0130,CHA022,prioritize,15,23.8,In Review
+ACT0131,CHA035,escalate,35,8.0,Complete
+ACT0132,CHA031,validate,21,3.6,Complete
+ACT0133,CHA020,prioritize,40,5.5,Proposed
+ACT0134,CHA006,document,3,9.8,Proposed
+ACT0135,CHA015,validate,17,22.2,Ready
+ACT0136,CHA006,document,18,21.7,Complete
+ACT0137,CHA032,monitor,10,2.1,In Review
+ACT0138,CHA008,automate,33,19.3,Ready
+ACT0139,CHA001,escalate,15,21.2,Complete
+ACT0140,CHA036,document,21,12.1,Proposed
+ACT0141,CHA001,document,36,11.8,In Review
+ACT0142,CHA017,escalate,3,6.9,Ready
+ACT0143,CHA030,escalate,41,9.7,Proposed
+ACT0144,CHA029,escalate,37,4.2,In Review
+ACT0145,CHA035,prioritize,9,20.7,Complete
+ACT0146,CHA023,validate,27,23.4,Proposed
+ACT0147,CHA019,document,3,13.4,Complete
+ACT0148,CHA028,prioritize,32,3.1,Complete
+ACT0149,CHA002,monitor,2,17.5,In Review
+ACT0150,CHA009,monitor,6,21.6,Complete
+ACT0151,CHA020,automate,17,22.3,In Review
+ACT0152,CHA012,prioritize,10,12.7,In Review
+ACT0153,CHA032,escalate,25,5.0,Ready
+ACT0154,CHA029,automate,3,9.9,Ready
+ACT0155,CHA032,document,15,8.6,Ready
+ACT0156,CHA021,escalate,20,15.0,Proposed
+ACT0157,CHA023,monitor,9,6.4,Proposed
+ACT0158,CHA029,monitor,20,17.9,Ready
+ACT0159,CHA017,validate,15,18.0,Proposed
+ACT0160,CHA035,automate,7,5.9,In Review
+ACT0161,CHA027,prioritize,3,15.0,In Review
+ACT0162,CHA006,escalate,21,19.6,Ready
+ACT0163,CHA030,escalate,10,8.3,In Review
+ACT0164,CHA006,prioritize,9,20.1,Ready
+ACT0165,CHA020,prioritize,15,14.9,Complete
+ACT0166,CHA009,monitor,23,15.7,In Review
+ACT0167,CHA009,validate,23,17.5,Proposed
+ACT0168,CHA011,prioritize,30,16.8,In Review
+ACT0169,CHA034,document,40,8.2,Ready
+ACT0170,CHA011,validate,20,13.7,Ready
+ACT0171,CHA026,monitor,28,18.2,Proposed
+ACT0172,CHA025,prioritize,33,6.3,Complete
+ACT0173,CHA016,document,30,12.2,Ready
+ACT0174,CHA010,monitor,27,8.1,Ready
+ACT0175,CHA020,validate,9,4.9,Ready
+ACT0176,CHA035,validate,44,17.6,Ready
+ACT0177,CHA026,prioritize,28,17.8,In Review
+ACT0178,CHA009,prioritize,7,19.2,Ready
+ACT0179,CHA011,validate,35,12.0,In Review
+ACT0180,CHA028,prioritize,11,10.2,In Review
+ACT0181,CHA012,escalate,6,13.6,In Review
+ACT0182,CHA029,automate,39,16.6,Ready
+ACT0183,CHA008,prioritize,35,7.2,In Review
+ACT0184,CHA003,automate,7,22.6,Ready
+ACT0185,CHA002,monitor,39,13.8,In Review
+ACT0186,CHA007,validate,19,17.8,Complete
+ACT0187,CHA025,escalate,36,4.2,Ready
+ACT0188,CHA022,document,38,14.4,Ready
+ACT0189,CHA014,monitor,26,7.5,Ready
+ACT0190,CHA035,document,3,22.3,Complete
+ACT0191,CHA006,prioritize,20,20.5,Complete
+ACT0192,CHA007,escalate,32,10.5,Proposed
+ACT0193,CHA030,validate,29,17.8,Complete
+ACT0194,CHA034,validate,25,17.4,In Review
+ACT0195,CHA028,prioritize,39,16.9,Proposed
+ACT0196,CHA006,prioritize,14,16.9,Proposed
+ACT0197,CHA003,prioritize,16,5.3,Ready
+ACT0198,CHA032,prioritize,12,12.8,Ready
+ACT0199,CHA005,monitor,41,3.8,Complete
+ACT0200,CHA021,prioritize,43,19.6,Ready
+ACT0201,CHA013,validate,4,10.2,Complete
+ACT0202,CHA028,automate,17,20.6,Complete
+ACT0203,CHA024,validate,23,23.6,In Review
+ACT0204,CHA020,validate,28,8.1,Complete
+ACT0205,CHA017,document,33,15.6,Complete
+ACT0206,CHA025,escalate,10,15.2,Ready
+ACT0207,CHA005,prioritize,37,5.7,Ready
+ACT0208,CHA020,automate,26,17.5,Ready
+ACT0209,CHA005,escalate,44,4.3,Ready
+ACT0210,CHA003,escalate,42,21.7,Proposed
+ACT0211,CHA035,escalate,10,6.3,Proposed
+ACT0212,CHA006,prioritize,29,9.1,Ready
+ACT0213,CHA001,escalate,14,8.5,Proposed
+ACT0214,CHA020,automate,7,2.6,Proposed
+ACT0215,CHA036,prioritize,17,7.0,Ready
+ACT0216,CHA029,escalate,28,10.3,In Review
+ACT0217,CHA004,validate,27,22.2,Complete
+ACT0218,CHA006,automate,5,11.2,In Review
+ACT0219,CHA025,prioritize,21,12.4,Ready
+ACT0220,CHA007,escalate,9,19.2,In Review
