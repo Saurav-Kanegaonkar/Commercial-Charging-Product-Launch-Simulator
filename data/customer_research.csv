@@ -1,0 +1,49 @@
+interview_id,segment,persona,product_id,pain_point,evidence_strength,mentions,requested_capability,prd_surface,pm_decision
+INT001,Multifamily parking,Energy engineer,P02,Needs load sharing and panel constraints documented,83.0,13,Power management calculator,Technical requirement,Add to launch scope
+INT002,Autonomous service depot,Service lead,P03,Needs remote diagnostics and parts plan before launch,74.0,10,Service readiness runbook,Launch ops,Validate in next discovery sprint
+INT003,Highway retail,Driver support,P01,Needs non-member payment issues reduced,57.0,5,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT004,Workplace campus,Fleet operator,P02,Needs uptime and queue predictability during shift change,81.0,13,Stalls upon arrival forecast,Product feature,Add to launch scope
+INT005,Autonomous service depot,Program manager,P03,Needs launch blockers visible before demo,75.0,6,Launch gate dashboard,Operating cadence,Validate in next discovery sprint
+INT006,Urban retail,Driver support,P01,Needs non-member payment issues reduced,61.0,8,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT007,Workplace campus,Driver support,P02,Needs non-member payment issues reduced,61.0,7,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT008,Workplace campus,Property manager,P02,Needs billing and monthly statement confidence,70.0,3,Paid charging statement view,Portal feature,Validate in next discovery sprint
+INT009,Highway retail,Site owner,P01,Wants a clear payback model before committing capital,61.0,7,ROI estimate and pricing controls,Commercial doc,Validate in next discovery sprint
+INT010,Autonomous service depot,Driver support,P03,Needs non-member payment issues reduced,72.0,10,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT011,Autonomous service depot,Energy engineer,P03,Needs load sharing and panel constraints documented,95.0,7,Power management calculator,Technical requirement,Add to launch scope
+INT012,Multifamily parking,Service lead,P02,Needs remote diagnostics and parts plan before launch,89.0,11,Service readiness runbook,Launch ops,Add to launch scope
+INT013,Autonomous service depot,Site owner,P03,Wants a clear payback model before committing capital,67.0,2,ROI estimate and pricing controls,Commercial doc,Validate in next discovery sprint
+INT014,Highway retail,Energy engineer,P01,Needs load sharing and panel constraints documented,80.0,5,Power management calculator,Technical requirement,Validate in next discovery sprint
+INT015,Urban retail,Fleet operator,P01,Needs uptime and queue predictability during shift change,65.0,3,Stalls upon arrival forecast,Product feature,Validate in next discovery sprint
+INT016,Multifamily parking,Energy engineer,P02,Needs load sharing and panel constraints documented,67.0,12,Power management calculator,Technical requirement,Validate in next discovery sprint
+INT017,Robot operations hub,Site owner,P03,Wants a clear payback model before committing capital,63.0,5,ROI estimate and pricing controls,Commercial doc,Validate in next discovery sprint
+INT018,Workplace campus,Driver support,P02,Needs non-member payment issues reduced,83.0,5,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT019,Workplace campus,Program manager,P02,Needs launch blockers visible before demo,82.0,11,Launch gate dashboard,Operating cadence,Add to launch scope
+INT020,Regional fleet depot,Property manager,P01,Needs billing and monthly statement confidence,71.0,13,Paid charging statement view,Portal feature,Validate in next discovery sprint
+INT021,Highway retail,Program manager,P01,Needs launch blockers visible before demo,98,6,Launch gate dashboard,Operating cadence,Add to launch scope
+INT022,Highway retail,Program manager,P01,Needs launch blockers visible before demo,79.0,2,Launch gate dashboard,Operating cadence,Validate in next discovery sprint
+INT023,Robot operations hub,Driver support,P03,Needs non-member payment issues reduced,93.0,4,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT024,Regional fleet depot,Service lead,P01,Needs remote diagnostics and parts plan before launch,98,5,Service readiness runbook,Launch ops,Validate in next discovery sprint
+INT025,Hospitality destination,Property manager,P02,Needs billing and monthly statement confidence,40.0,4,Paid charging statement view,Portal feature,Validate in next discovery sprint
+INT026,Highway retail,Energy engineer,P01,Needs load sharing and panel constraints documented,67.0,5,Power management calculator,Technical requirement,Validate in next discovery sprint
+INT027,Highway retail,Installer,P01,Needs checklist clarity before commissioning,92.0,13,Installer handoff checklist,Launch ops,Add to launch scope
+INT028,Regional fleet depot,Fleet operator,P01,Needs uptime and queue predictability during shift change,69.0,6,Stalls upon arrival forecast,Product feature,Validate in next discovery sprint
+INT029,Regional fleet depot,Program manager,P01,Needs launch blockers visible before demo,72.0,11,Launch gate dashboard,Operating cadence,Validate in next discovery sprint
+INT030,Robot operations hub,Energy engineer,P03,Needs load sharing and panel constraints documented,79.0,12,Power management calculator,Technical requirement,Add to launch scope
+INT031,Highway retail,Property manager,P01,Needs billing and monthly statement confidence,72.0,5,Paid charging statement view,Portal feature,Validate in next discovery sprint
+INT032,Autonomous service depot,Energy engineer,P03,Needs load sharing and panel constraints documented,48.0,4,Power management calculator,Technical requirement,Validate in next discovery sprint
+INT033,Highway retail,Driver support,P01,Needs non-member payment issues reduced,77.0,3,Payment troubleshooting flow,Support feature,Validate in next discovery sprint
+INT034,Multifamily parking,Installer,P02,Needs checklist clarity before commissioning,71.0,9,Installer handoff checklist,Launch ops,Validate in next discovery sprint
+INT035,Workplace campus,Program manager,P02,Needs launch blockers visible before demo,76.0,8,Launch gate dashboard,Operating cadence,Validate in next discovery sprint
+INT036,Hospitality destination,Fleet operator,P02,Needs uptime and queue predictability during shift change,60.0,6,Stalls upon arrival forecast,Product feature,Validate in next discovery sprint
+INT037,Regional fleet depot,Program manager,P01,Needs launch blockers visible before demo,78.0,4,Launch gate dashboard,Operating cadence,Validate in next discovery sprint
+INT038,Workplace campus,Site owner,P02,Wants a clear payback model before committing capital,78.0,10,ROI estimate and pricing controls,Commercial doc,Add to launch scope
+INT039,Robot operations hub,Installer,P03,Needs checklist clarity before commissioning,84.0,13,Installer handoff checklist,Launch ops,Add to launch scope
+INT040,Highway retail,Installer,P01,Needs checklist clarity before commissioning,84.0,8,Installer handoff checklist,Launch ops,Add to launch scope
+INT041,Workplace campus,Site owner,P02,Wants a clear payback model before committing capital,88.0,5,ROI estimate and pricing controls,Commercial doc,Validate in next discovery sprint
+INT042,Highway retail,Property manager,P01,Needs billing and monthly statement confidence,53.0,6,Paid charging statement view,Portal feature,Validate in next discovery sprint
+INT043,Autonomous service depot,Energy engineer,P03,Needs load sharing and panel constraints documented,64.0,9,Power management calculator,Technical requirement,Validate in next discovery sprint
+INT044,Robot operations hub,Property manager,P03,Needs billing and monthly statement confidence,91.0,7,Paid charging statement view,Portal feature,Add to launch scope
+INT045,Workplace campus,Service lead,P02,Needs remote diagnostics and parts plan before launch,84.0,12,Service readiness runbook,Launch ops,Add to launch scope
+INT046,Hospitality destination,Program manager,P02,Needs launch blockers visible before demo,69.0,5,Launch gate dashboard,Operating cadence,Validate in next discovery sprint
+INT047,Urban retail,Service lead,P01,Needs remote diagnostics and parts plan before launch,87.0,4,Service readiness runbook,Launch ops,Validate in next discovery sprint
+INT048,Highway retail,Fleet operator,P01,Needs uptime and queue predictability during shift change,72.0,3,Stalls upon arrival forecast,Product feature,Validate in next discovery sprint

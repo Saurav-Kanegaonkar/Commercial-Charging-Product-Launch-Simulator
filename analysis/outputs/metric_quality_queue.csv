@@ -1,0 +1,13 @@
+metric_id,metric_name,product_id,product_line,definition,source_system,readiness_score,quality_score,launch_use,gap
+M07-P02,Demo readiness,P02,Commercial Level 2 charging,Percent of required flows with seeded data and assigned presenter,Program demo checklist,55.0,86.0,Internal demo planning,Backfill source ownership and metric definition
+M08-P03,Customer evidence strength,P03,Autonomous fleet charging pilot,Weighted discovery mentions and persona coverage,Research notes,57.0,92.0,PRD priority,Backfill source ownership and metric definition
+M05-P01,Service SLA hours,P01,Commercial DC fast charging,Median time from fault detection to service action,Ticket and remote diagnostics logs,60.0,84.0,Support readiness,Backfill source ownership and metric definition
+M01-P02,Sessions per post per day,P02,Commercial Level 2 charging,Average completed charging sessions divided by installed posts,Charging session events,64.0,76.0,Demand and site host ROI,No blocking gap
+M03-P01,Billing success percent,P01,Commercial DC fast charging,"Paid sessions with authorization, receipt, and settlement complete",Payment and receipt logs,64.0,79.0,Paid charging launch gate,No blocking gap
+M01-P03,Sessions per post per day,P03,Autonomous fleet charging pilot,Average completed charging sessions divided by installed posts,Charging session events,64.0,82.0,Demand and site host ROI,No blocking gap
+M08-P02,Customer evidence strength,P02,Commercial Level 2 charging,Weighted discovery mentions and persona coverage,Research notes,68.0,98.0,PRD priority,No blocking gap
+M02-P01,Uptime percent,P01,Commercial DC fast charging,Online and available minutes divided by total site minutes,Network operations events,74.0,81.0,Reliability promise,No blocking gap
+M04-P02,Connectivity score,P02,Commercial Level 2 charging,"Weighted signal quality, gateway health, and charger data freshness",Commissioning and device telemetry,77.0,92.0,Commercial wall connector readiness,No blocking gap
+M04-P03,Connectivity score,P03,Autonomous fleet charging pilot,"Weighted signal quality, gateway health, and charger data freshness",Commissioning and device telemetry,78.0,85.0,Commercial wall connector readiness,No blocking gap
+M05-P02,Service SLA hours,P02,Commercial Level 2 charging,Median time from fault detection to service action,Ticket and remote diagnostics logs,79.0,84.0,Support readiness,No blocking gap
+M05-P03,Service SLA hours,P03,Autonomous fleet charging pilot,Median time from fault detection to service action,Ticket and remote diagnostics logs,79.0,84.0,Support readiness,No blocking gap

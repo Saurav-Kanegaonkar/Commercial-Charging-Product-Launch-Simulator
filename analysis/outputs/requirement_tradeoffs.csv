@@ -1,0 +1,15 @@
+requirement_id,product_id,product_line,requirement,source_signal,dependency,customer_evidence_score,engineering_complexity,launch_impact,readiness_score,risk_score,decision,owner,demo_status
+REQ023,P02,Commercial Level 2 charging,Non-member charging support path,Support cases,App and payment telemetry,63.0,89.0,79.0,60.0,66.0,Pilot behind launch flag,Customer Support,Ready
+REQ031,P03,Autonomous fleet charging pilot,Payment authorization telemetry,Support cases,Billing and receipt events,55.0,90.0,69.0,53.0,64.0,Pilot behind launch flag,Payments,Needs runbook
+REQ016,P02,Commercial Level 2 charging,Remote diagnostics event stream,Service ops,Network operations signal,63.0,71.0,69.0,59.0,61.0,Pilot behind launch flag,Service Engineering,Ready
+REQ011,P01,Commercial DC fast charging,Non-member charging support path,Support cases,App and payment telemetry,69.0,75.0,68.0,60.0,59.0,Pilot behind launch flag,Customer Support,Ready
+REQ001,P01,Commercial DC fast charging,Pricing controls,Customer discovery,Commercial portal,55.0,48.0,67.0,59.0,58.0,Pilot behind launch flag,Product Management,Needs hardware stub
+REQ009,P01,Commercial DC fast charging,Site host ROI model,Sales discovery,Utilization and rate assumptions,63.0,46.0,47.0,55.0,58.0,Pilot behind launch flag,Commercial Ops,Ready
+REQ007,P01,Commercial DC fast charging,Payment authorization telemetry,Support cases,Billing and receipt events,65.0,82.0,63.0,56.0,57.0,Pilot behind launch flag,Payments,Needs hardware stub
+REQ010,P01,Commercial DC fast charging,Service SLA exception report,Service ops,Ticket and uptime data,64.0,65.0,82.0,66.0,55.0,Pilot behind launch flag,Service Engineering,Needs sample data
+REQ028,P03,Autonomous fleet charging pilot,Remote diagnostics event stream,Service ops,Network operations signal,93.0,81.0,65.0,69.0,55.0,Escalate tradeoff,Service Engineering,Ready
+REQ022,P02,Commercial Level 2 charging,Service SLA exception report,Service ops,Ticket and uptime data,69.0,70.0,87.0,69.0,54.0,Pilot behind launch flag,Service Engineering,Needs sample data
+REQ030,P03,Autonomous fleet charging pilot,Power management setup evidence,Technical doc,Local site configuration,73.0,75.0,80.0,67.0,54.0,Escalate tradeoff,Energy Engineering,Needs sample data
+REQ004,P01,Commercial DC fast charging,Remote diagnostics event stream,Service ops,Network operations signal,45.0,65.0,82.0,58.0,51.0,Hold for more discovery,Service Engineering,Needs hardware stub
+REQ005,P01,Commercial DC fast charging,Installer completion checklist,Field pilot,Commissioning workflow,61.0,45.0,75.0,66.0,51.0,Pilot behind launch flag,Energy Engineering,Needs sample data
+REQ003,P01,Commercial DC fast charging,Live stall availability,Telemetry,Charging session events,58.0,55.0,84.0,66.0,50.0,Pilot behind launch flag,Software,Needs sample data

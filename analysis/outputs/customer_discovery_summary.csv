@@ -1,0 +1,9 @@
+segment,interviews,avg_evidence_strength,top_pain_point,requested_capability,pm_decision
+Highway retail,12,74.0,Needs checklist clarity before commissioning,Installer handoff checklist,Add to launch scope
+Urban retail,3,71.0,Needs non-member payment issues reduced,Payment troubleshooting flow,Validate in next discovery sprint
+Regional fleet depot,5,78.0,Needs billing and monthly statement confidence,Paid charging statement view,Validate in next discovery sprint
+Workplace campus,9,78.0,Needs uptime and queue predictability during shift change,Stalls upon arrival forecast,Add to launch scope
+Multifamily parking,4,78.0,Needs load sharing and panel constraints documented,Power management calculator,Add to launch scope
+Hospitality destination,3,56.0,Needs uptime and queue predictability during shift change,Stalls upon arrival forecast,Validate in next discovery sprint
+Robot operations hub,5,82.0,Needs checklist clarity before commissioning,Installer handoff checklist,Add to launch scope
+Autonomous service depot,7,71.0,Needs remote diagnostics and parts plan before launch,Service readiness runbook,Validate in next discovery sprint

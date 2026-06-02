@@ -1,7 +1,7 @@
 # Status
 
-- Project: Commercial Charging Product Launch Simulator
-- GitHub: https://github.com/Saurav-Kanegaonkar/Commercial-Charging-Product-Launch-Simulator
-- Status: complete
-- Resume Link Ready: Yes
-- Last update: Created to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Status: upgraded through the Portfolio Artifact Upgrade Workflow.
+- Artifact type: commercial charging product launch readiness simulator with PRD-style requirement tradeoffs.
+- Data status: deterministic synthetic data, generated with `scripts/score_operating_data.py`.
+- Public README status: written with company-domain language and no target-company name.
+- Safe to link as a commercial charging product management, customer discovery, requirements, launch readiness, and telemetry quality portfolio artifact after changes are pushed.

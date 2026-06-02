@@ -1,0 +1,25 @@
+metric_id,metric_name,product_id,product_line,definition,source_system,readiness_score,quality_score,launch_use,gap
+M01-P01,Sessions per post per day,P01,Commercial DC fast charging,Average completed charging sessions divided by installed posts,Charging session events,80.0,74.0,Demand and site host ROI,Add validation checks before launch readout
+M01-P02,Sessions per post per day,P02,Commercial Level 2 charging,Average completed charging sessions divided by installed posts,Charging session events,64.0,76.0,Demand and site host ROI,No blocking gap
+M01-P03,Sessions per post per day,P03,Autonomous fleet charging pilot,Average completed charging sessions divided by installed posts,Charging session events,64.0,82.0,Demand and site host ROI,No blocking gap
+M02-P01,Uptime percent,P01,Commercial DC fast charging,Online and available minutes divided by total site minutes,Network operations events,74.0,81.0,Reliability promise,No blocking gap
+M02-P02,Uptime percent,P02,Commercial Level 2 charging,Online and available minutes divided by total site minutes,Network operations events,84.0,83.0,Reliability promise,No blocking gap
+M02-P03,Uptime percent,P03,Autonomous fleet charging pilot,Online and available minutes divided by total site minutes,Network operations events,98,74.0,Reliability promise,No blocking gap
+M03-P01,Billing success percent,P01,Commercial DC fast charging,"Paid sessions with authorization, receipt, and settlement complete",Payment and receipt logs,64.0,79.0,Paid charging launch gate,No blocking gap
+M03-P02,Billing success percent,P02,Commercial Level 2 charging,"Paid sessions with authorization, receipt, and settlement complete",Payment and receipt logs,90.0,79.0,Paid charging launch gate,No blocking gap
+M03-P03,Billing success percent,P03,Autonomous fleet charging pilot,"Paid sessions with authorization, receipt, and settlement complete",Payment and receipt logs,89.0,88.0,Paid charging launch gate,No blocking gap
+M04-P01,Connectivity score,P01,Commercial DC fast charging,"Weighted signal quality, gateway health, and charger data freshness",Commissioning and device telemetry,90.0,87.0,Commercial wall connector readiness,No blocking gap
+M04-P02,Connectivity score,P02,Commercial Level 2 charging,"Weighted signal quality, gateway health, and charger data freshness",Commissioning and device telemetry,77.0,92.0,Commercial wall connector readiness,No blocking gap
+M04-P03,Connectivity score,P03,Autonomous fleet charging pilot,"Weighted signal quality, gateway health, and charger data freshness",Commissioning and device telemetry,78.0,85.0,Commercial wall connector readiness,No blocking gap
+M05-P01,Service SLA hours,P01,Commercial DC fast charging,Median time from fault detection to service action,Ticket and remote diagnostics logs,60.0,84.0,Support readiness,Backfill source ownership and metric definition
+M05-P02,Service SLA hours,P02,Commercial Level 2 charging,Median time from fault detection to service action,Ticket and remote diagnostics logs,79.0,84.0,Support readiness,No blocking gap
+M05-P03,Service SLA hours,P03,Autonomous fleet charging pilot,Median time from fault detection to service action,Ticket and remote diagnostics logs,79.0,84.0,Support readiness,No blocking gap
+M06-P01,Power margin kW,P01,Commercial DC fast charging,Available site capacity after expected charging load,Utility and panel capacity review,82.0,84.0,Engineering tradeoff,No blocking gap
+M06-P02,Power margin kW,P02,Commercial Level 2 charging,Available site capacity after expected charging load,Utility and panel capacity review,86.0,86.0,Engineering tradeoff,No blocking gap
+M06-P03,Power margin kW,P03,Autonomous fleet charging pilot,Available site capacity after expected charging load,Utility and panel capacity review,97.0,86.0,Engineering tradeoff,No blocking gap
+M07-P01,Demo readiness,P01,Commercial DC fast charging,Percent of required flows with seeded data and assigned presenter,Program demo checklist,83.0,84.0,Internal demo planning,No blocking gap
+M07-P02,Demo readiness,P02,Commercial Level 2 charging,Percent of required flows with seeded data and assigned presenter,Program demo checklist,55.0,86.0,Internal demo planning,Backfill source ownership and metric definition
+M07-P03,Demo readiness,P03,Autonomous fleet charging pilot,Percent of required flows with seeded data and assigned presenter,Program demo checklist,98,75.0,Internal demo planning,No blocking gap
+M08-P01,Customer evidence strength,P01,Commercial DC fast charging,Weighted discovery mentions and persona coverage,Research notes,80.0,80.0,PRD priority,No blocking gap
+M08-P02,Customer evidence strength,P02,Commercial Level 2 charging,Weighted discovery mentions and persona coverage,Research notes,68.0,98.0,PRD priority,No blocking gap
+M08-P03,Customer evidence strength,P03,Autonomous fleet charging pilot,Weighted discovery mentions and persona coverage,Research notes,57.0,92.0,PRD priority,Backfill source ownership and metric definition

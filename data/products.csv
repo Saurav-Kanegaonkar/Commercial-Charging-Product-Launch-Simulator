@@ -1,0 +1,4 @@
+product_id,product_line,hardware_offer,primary_customer,launch_stage,owner,posts_per_site,target_power_kw,grid_dependency,billing_model
+P01,Commercial DC fast charging,Eight post highway and retail site,"Fuel, retail, highway corridor, and fleet site hosts",Commercial pilot,Product Management,8,250,Utility transformer and demand charge review,Paid public charging with site host pricing controls
+P02,Commercial Level 2 charging,Networked wall connector groups,"Multifamily, workplace, hospitality, and parking operators",Scaling,Energy Engineering,12,11,Panel capacity and group power management,Paid or amenity charging with monthly statements
+P03,Autonomous fleet charging pilot,Depot and robot charging readiness package,"High utilization autonomous, robotics, and depot operators",Concept validation,Advanced Programs,16,350,"High power interconnect, queue logic, and remote diagnostics",Fleet operations cost center with utilization SLAs

@@ -1,0 +1,13 @@
+{
+  "seed": 4267,
+  "products": 3,
+  "sites": 32,
+  "requirements": 36,
+  "interviews": 48,
+  "metrics": 24,
+  "avg_launch_readiness": 67.4,
+  "blocked_gates": 6,
+  "watch_gates": 7,
+  "top_product": "Autonomous fleet charging pilot",
+  "modeled_revenue": 23919710.0
+}

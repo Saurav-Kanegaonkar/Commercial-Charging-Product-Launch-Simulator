@@ -1,0 +1,4 @@
+product_id,product_line,launch_stage,launch_readiness_score,priority_score,avg_install_readiness_pct,avg_connectivity_score,avg_metric_quality,open_site_blockers,modeled_annual_revenue,recommended_next_move
+P03,Autonomous fleet charging pilot,Concept validation,68.3,88.7,42.0,69.0,83.0,8,14026393.0,Run executive tradeoff review
+P01,Commercial DC fast charging,Commercial pilot,64.2,45.7,69.0,74.0,82.0,1,7384834.0,Close launch evidence gaps
+P02,Commercial Level 2 charging,Scaling,69.8,41.7,73.0,66.0,86.0,3,2508483.0,Close launch evidence gaps

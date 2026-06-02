@@ -6,49 +6,146 @@
   <title>Commercial Charging Product Launch Simulator</title>
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body style="--accent:#dc2626;--bg:#fff1f2">
-  <main class="shell">
-    <header class="hero">
+<body>
+  <main class="app-shell">
+    <header class="topbar">
       <div>
-        <p class="eyebrow">Ops Console / commercial charging product requirements, customer discovery, launch documentation, engineering tradeoffs, and charging-system analytics</p>
-        <h1>Commercial Charging Product Launch Simulator</h1>
+        <p class="eyebrow">Commercial charging product management</p>
+        <h1>Product Launch Readiness Simulator</h1>
       </div>
-      <aside>
-        <b>Purpose</b>
-        <span>Turn messy charging launch requirement-level signals into a ranked operating artifact with recommendations a stakeholder can act on.</span>
-      </aside>
+      <div class="status-pill" id="portfolioStatus">Loading</div>
     </header>
-    <section class="metrics">
-      <article><span>Modeled rows</span><strong>6.0K+</strong><em>source-style</em></article>
-      <article><span>Ranked queue</span><strong>25</strong><em>charging launch requirements</em></article>
-      <article><span>Action pool</span><strong>220</strong><em>candidates</em></article>
-      <article><span>Review time</span><strong>-6 hrs</strong><em>weekly</em></article>
+
+    <section class="control-strip" aria-label="Artifact controls">
+      <label for="productFilter">Product line</label>
+      <select id="productFilter">
+        <option value="all">All product lines</option>
+      </select>
+      <nav class="tabs" aria-label="Artifact surfaces">
+        <button class="tab active" data-view="cockpit" type="button">Readiness</button>
+        <button class="tab" data-view="requirements" type="button">Tradeoffs</button>
+        <button class="tab" data-view="discovery" type="button">Discovery</button>
+        <button class="tab" data-view="evidence" type="button">Evidence</button>
+      </nav>
     </section>
-    <section class="main-grid">
-      <article class="panel lead">
-        <p class="eyebrow">Launch blockers</p>
-        <h2>Priority queue</h2>
-        <table>
-          <thead><tr><th>charging launch requirement</th><th>Signal</th><th>Risk</th><th>Next move</th></tr></thead>
-          <tbody>
-            <tr><td>Segment A</td><td>Feedback loop</td><td>High</td><td>Escalate with source check</td></tr>
-            <tr><td>Segment B</td><td>Execution queue</td><td>Medium</td><td>Test with clear owner</td></tr>
-            <tr><td>Segment C</td><td>Quality gap</td><td>Watch</td><td>Document metric definition</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel narrative">
-        <p class="eyebrow">What the analysis says</p>
-        <h2>Recommendations over screenshots</h2>
-        <p>The artifact is built around decisions, not dashboard decoration: each source table feeds a ranked queue, and each queue item resolves into a recommendation.</p>
-        <p>The strongest opportunities appear where performance upside, measurement quality, and operating readiness overlap.</p>
-      </article>
+
+    <section class="kpi-grid" id="kpiGrid" aria-label="Launch KPIs"></section>
+
+    <section class="view active" id="cockpit">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Launch gate cockpit</p>
+          <h2>Where the product review should focus</h2>
+        </div>
+        <p id="cockpitSummary"></p>
+      </div>
+      <div class="split-layout">
+        <article class="panel">
+          <div class="panel-title">
+            <h3>Launch readiness queue</h3>
+            <span id="queueCount">0 lines</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product line</th>
+                  <th>Readiness</th>
+                  <th>Priority</th>
+                  <th>Blockers</th>
+                  <th>Next move</th>
+                </tr>
+              </thead>
+              <tbody id="launchQueue"></tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <h3>Gate status</h3>
+            <span id="gateCount">0 gates</span>
+          </div>
+          <div class="gate-list" id="gateList"></div>
+        </article>
+      </div>
     </section>
-    <section class="recommendations">
-      <article><b>01</b><h3>Validate</h3><p>Confirm source definitions before scaling the insight into recurring reporting.</p></article>
-      <article><b>02</b><h3>Prioritize</h3><p>Move the highest-value charging launch requirement segment into the next operating review.</p></article>
-      <article><b>03</b><h3>Automate</h3><p>Convert the queue into a stakeholder-ready digest for repeated decisions.</p></article>
+
+    <section class="view" id="requirements">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Requirements and tradeoff lab</p>
+          <h2>What ships, pilots, or needs escalation</h2>
+        </div>
+        <p>Requirement priority is based on customer evidence, launch impact, engineering complexity, and risk.</p>
+      </div>
+      <div class="tradeoff-grid" id="tradeoffGrid"></div>
+    </section>
+
+    <section class="view" id="discovery">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Customer discovery and demo planning</p>
+          <h2>Evidence behind the launch scope</h2>
+        </div>
+        <p id="discoverySummary"></p>
+      </div>
+      <div class="split-layout">
+        <article class="panel">
+          <div class="panel-title">
+            <h3>Discovery themes</h3>
+            <span id="discoveryCount">0 segments</span>
+          </div>
+          <div class="discovery-list" id="discoveryList"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <h3>Owner-ready actions</h3>
+            <span>launch digest</span>
+          </div>
+          <div class="action-list" id="actionList"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="evidence">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Data and quality evidence</p>
+          <h2>Metrics that can defend a launch decision</h2>
+        </div>
+        <p>Metrics below are queued when readiness or quality would weaken a product launch readout.</p>
+      </div>
+      <div class="split-layout">
+        <article class="panel">
+          <div class="panel-title">
+            <h3>Telemetry quality queue</h3>
+            <span id="metricCount">0 metrics</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Metric</th>
+                  <th>Readiness</th>
+                  <th>Quality</th>
+                  <th>Gap</th>
+                </tr>
+              </thead>
+              <tbody id="metricQueue"></tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <h3>Synthetic site blockers</h3>
+            <span id="siteCount">0 sites</span>
+          </div>
+          <div class="site-list" id="siteList"></div>
+        </article>
+      </div>
     </section>
   </main>
+
+  <script src="src/app.js"></script>
 </body>
 </html>

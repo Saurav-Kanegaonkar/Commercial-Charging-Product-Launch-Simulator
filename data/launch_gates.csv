@@ -1,0 +1,19 @@
+product_id,product_line,gate,weight,score,status,risk_note
+P01,Commercial DC fast charging,Requirements clarity,0.22,71.0,Watch,Monitor in weekly review
+P01,Commercial DC fast charging,Customer evidence,0.2,58.0,Blocked,Needs launch owner
+P01,Commercial DC fast charging,Engineering dependency closure,0.18,32.0,Blocked,Needs launch owner
+P01,Commercial DC fast charging,Telemetry and metrics readiness,0.16,82.0,Ready,Ready for demo evidence
+P01,Commercial DC fast charging,Service and support readiness,0.14,86.0,Ready,Ready for demo evidence
+P01,Commercial DC fast charging,Launch docs and demo readiness,0.1,61.0,Blocked,Needs launch owner
+P02,Commercial Level 2 charging,Requirements clarity,0.22,71.0,Watch,Monitor in weekly review
+P02,Commercial Level 2 charging,Customer evidence,0.2,69.0,Watch,Monitor in weekly review
+P02,Commercial Level 2 charging,Engineering dependency closure,0.18,50.0,Blocked,Needs launch owner
+P02,Commercial Level 2 charging,Telemetry and metrics readiness,0.16,75.0,Watch,Monitor in weekly review
+P02,Commercial Level 2 charging,Service and support readiness,0.14,88.0,Ready,Ready for demo evidence
+P02,Commercial Level 2 charging,Launch docs and demo readiness,0.1,71.0,Watch,Monitor in weekly review
+P03,Autonomous fleet charging pilot,Requirements clarity,0.22,69.0,Watch,Monitor in weekly review
+P03,Autonomous fleet charging pilot,Customer evidence,0.2,71.0,Watch,Monitor in weekly review
+P03,Autonomous fleet charging pilot,Engineering dependency closure,0.18,39.0,Blocked,Needs launch owner
+P03,Autonomous fleet charging pilot,Telemetry and metrics readiness,0.16,81.0,Ready,Ready for demo evidence
+P03,Autonomous fleet charging pilot,Service and support readiness,0.14,97.0,Ready,Ready for demo evidence
+P03,Autonomous fleet charging pilot,Launch docs and demo readiness,0.1,54.0,Blocked,Needs launch owner
